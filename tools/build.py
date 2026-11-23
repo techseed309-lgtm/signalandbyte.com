@@ -362,7 +362,7 @@ def feed(posts):
                 f"<pubDate>{dt.datetime.fromisoformat(p['date']).strftime('%a, %d %b %Y 08:00:00 +0000')}</pubDate>"
                 f"<category>{COLLECTIONS[p['collection']][0]}</category><description>{html.escape(p['description'])}</description></item>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Signal &amp; Byte</title>'
-            f"<link>{SITE}/</link><description>Tech news, decoded.</description><language>en</language>"
+            f"<link>{SITE}/</link><description>Science &amp; tech, decoded.</description><language>en</language>"
             + "".join(item(p) for p in posts) + "</channel></rss>\n")
 
 
