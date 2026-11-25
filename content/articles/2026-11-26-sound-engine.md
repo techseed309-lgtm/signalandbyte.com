@@ -3,6 +3,7 @@ title: "How sound waves make power and cold"
 description: A sound wave can do a piston's job. One way it turns heat into electricity; the other way it moves heat with no refrigerant and no compressor. How it works, how far it has really got, where it still loses, and what to do in the meantime.
 date: 2026-11-26
 tags: Science, Energy, Engineering, Decoded
+video: BAuo_0j2zv4
 ---
 In a Chinese lab, sound waves are already making heat over 200 degrees, hot enough for factory steam. From spring 2027, a Dutch company plans to heat homes with them, with no refrigerant and no compressor. Here is how a sound wave does a piston's job in both directions, how far each direction has really got, and where it still loses to the machine on your wall.
 
